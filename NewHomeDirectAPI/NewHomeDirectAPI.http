@@ -1,0 +1,6 @@
+@NewHomeDirectAPI_HostAddress = http://localhost:5027
+
+GET {{NewHomeDirectAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
